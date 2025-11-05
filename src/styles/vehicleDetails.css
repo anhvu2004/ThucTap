@@ -1,0 +1,359 @@
+.vehicle-details-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #e0f2fe 0%, #e0e7ff 100%);
+  padding: 32px 16px;
+}
+
+.vehicle-details-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  background: white;
+  border-radius: 16px;
+  padding: 32px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* Breadcrumb */
+.breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 24px;
+  font-size: 14px;
+}
+
+.breadcrumb-back {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  background: none;
+  border: none;
+  color: #2563eb;
+  cursor: pointer;
+  font-size: 14px;
+  padding: 0;
+  transition: opacity 0.2s;
+}
+
+.breadcrumb-back:hover {
+  opacity: 0.8;
+}
+
+.breadcrumb-current {
+  color: #0f172a;
+  font-weight: 600;
+}
+
+/* Content Layout */
+.details-content {
+  display: grid;
+  grid-template-columns: 480px 1fr;
+  gap: 32px;
+  align-items: flex-start;
+}
+
+/* Panel Titles */
+.panel-title {
+  font-size: 18px;
+  font-weight: 700;
+  color: #0f172a;
+  margin: 0 0 20px 0;
+}
+
+/* Left Panel - Vehicle Info */
+.vehicle-info-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.license-plate-card {
+  background: #fff;
+  border: 2px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.plate-display {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.plate-number {
+  background: #fbbf24;
+  color: #000;
+  font-size: 20px;
+  font-weight: 700;
+  padding: 10px 18px;
+  border-radius: 8px;
+  border: 2px solid #000;
+  letter-spacing: 1px;
+}
+
+.vehicle-model {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.model-label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #0f172a;
+}
+
+.manufacturer {
+  font-size: 14px;
+  color: #64748b;
+}
+
+.delete-btn {
+  background: none;
+  border: none;
+  color: #ef4444;
+  cursor: pointer;
+  padding: 8px;
+  border-radius: 6px;
+  transition: background 0.2s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.delete-btn:hover {
+  background: #fee2e2;
+}
+
+/* Info Grid */
+.info-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.info-item {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.info-item-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.info-label {
+  font-size: 13px;
+  font-weight: 500;
+  color: #64748b;
+}
+
+.info-value {
+  font-size: 14px;
+  font-weight: 500;
+  color: #0f172a;
+  line-height: 1.5;
+}
+
+/* Schedule Button */
+.btn-schedule {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 12px 24px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+  margin-top: 4px;
+}
+
+.btn-schedule:hover {
+  background: #1d4ed8;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(37, 99, 235, 0.3);
+}
+
+/* Right Panel - History */
+.history-panel {
+  display: flex;
+  flex-direction: column;
+}
+
+.history-timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.timeline-item {
+  display: flex;
+  gap: 16px;
+  position: relative;
+}
+
+.timeline-marker {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 4px;
+}
+
+.timeline-dot {
+  width: 12px;
+  height: 12px;
+  background: #2563eb;
+  border-radius: 50%;
+  border: 3px solid #e0f2fe;
+  flex-shrink: 0;
+  z-index: 1;
+}
+
+.timeline-line {
+  width: 2px;
+  flex: 1;
+  background: #e2e8f0;
+  margin-top: 4px;
+  margin-bottom: 4px;
+}
+
+.timeline-content {
+  flex: 1;
+  padding-bottom: 24px;
+}
+
+.timeline-date {
+  font-size: 14px;
+  font-weight: 600;
+  color: #0f172a;
+  margin-bottom: 12px;
+}
+
+.timeline-card {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.timeline-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.timeline-label {
+  font-size: 13px;
+  font-weight: 500;
+  color: #64748b;
+}
+
+.timeline-center {
+  font-size: 14px;
+  color: #0f172a;
+  line-height: 1.5;
+}
+
+.timeline-result {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.result-label {
+  font-size: 13px;
+  font-weight: 500;
+  color: #64748b;
+}
+
+.result-status {
+  font-size: 14px;
+  font-weight: 700;
+  padding: 4px 0;
+}
+
+.result-status.passed {
+  color: #16a34a;
+}
+
+.result-status.failed {
+  color: #dc2626;
+}
+
+/* Failure Reasons */
+.failure-reasons {
+  background: #fffbeb;
+  border: 1px solid #fde68a;
+  border-radius: 8px;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.reason-text {
+  font-size: 13px;
+  color: #92400e;
+  line-height: 1.5;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .details-content {
+    grid-template-columns: 1fr;
+  }
+
+  .vehicle-info-panel {
+    max-width: 600px;
+  }
+}
+
+@media (max-width: 768px) {
+  .vehicle-details-container {
+    padding: 24px 20px;
+  }
+
+  .license-plate-card {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .info-item-row {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .vehicle-details-page {
+    padding: 16px 12px;
+  }
+
+  .vehicle-details-container {
+    padding: 20px 16px;
+  }
+
+  .plate-display {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .plate-number {
+    font-size: 18px;
+    padding: 8px 16px;
+  }
+}

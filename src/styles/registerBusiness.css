@@ -1,0 +1,185 @@
+.register-business-container {
+  width: 100%;
+}
+
+.register-business-form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.register-business-title {
+  font-size: 17px;
+  font-weight: 600;
+  color: #1a1a1a;
+  margin: 0 0 10px 0;
+}
+
+.register-business-description {
+  font-size: 13px;
+  color: #666;
+  margin: -8px 0 0 0;
+}
+
+.register-business-error {
+  background-color: #fee;
+  color: #c33;
+  padding: 10px;
+  border-radius: 6px;
+  font-size: 14px;
+  border: 1px solid #fcc;
+}
+
+/* OTP Styles */
+.otp-input-group {
+  display: flex;
+  gap: 6px;
+  justify-content: center;
+  margin: 10px 0;
+}
+
+.otp-input-box {
+  width: 45px;
+  height: 45px;
+  text-align: center;
+  font-size: 18px;
+  font-weight: 600;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+.otp-input-box:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+.otp-resend-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 12px;
+  margin-top: -10px;
+}
+
+.otp-countdown {
+  color: #666;
+}
+
+.otp-resend-btn {
+  background: none;
+  border: none;
+  color: #2563eb;
+  cursor: pointer;
+  text-decoration: underline;
+  font-size: 12px;
+  padding: 0;
+}
+
+.otp-resend-btn:hover {
+  color: #1e40af;
+}
+
+/* Password Wrapper */
+.password-wrapper {
+  position: relative;
+  width: 100%;
+}
+
+.password-wrapper .floating-input {
+  padding-right: 50px;
+}
+
+.password-toggle-btn {
+  position: absolute;
+  right: 16px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4px;
+  z-index: 2;
+}
+
+.password-toggle-btn:hover {
+  color: #666;
+}
+
+/* Submit Button */
+.register-business-btn {
+  width: 100%;
+  padding: 12px;
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 20px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  margin-top: 4px;
+}
+
+.register-business-btn:hover {
+  background-color: #1e40af;
+}
+
+.register-business-btn-success {
+  background-color: #10b981;
+}
+
+.register-business-btn-success:hover {
+  background-color: #059669;
+}
+
+/* Floating Label Styles */
+.floating-label-group {
+  position: relative;
+  margin-bottom: 12px;
+}
+
+.floating-input {
+  width: 100%;
+  padding: 11px 16px;
+  font-size: 14px;
+  border: 1px solid #ccc;
+  border-radius: 20px;
+  outline: none;
+  transition: all 0.3s ease;
+  background: white;
+}
+
+.floating-input:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+.floating-input:focus + .floating-label,
+.floating-input:not(:placeholder-shown) + .floating-label {
+  top: -8px;
+  font-size: 11px;
+  color: #666;
+  background: white;
+}
+
+.floating-label {
+  position: absolute;
+  left: 16px;
+  top: 12px;
+  font-size: 13px;
+  color: #999;
+  pointer-events: none;
+  transition: all 0.3s ease;
+  background: white;
+  padding: 0 6px;
+}
+
+.required-star {
+  color: #ef4444;
+}

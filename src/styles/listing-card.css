@@ -1,0 +1,155 @@
+.listing-card {
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+  padding: 20px;
+  border-left: 4px solid #e5e7eb;
+  transition: box-shadow 0.2s;
+  cursor: pointer;
+}
+
+.listing-card:hover {
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.listing-card:focus-visible {
+  outline: 2px solid #2563eb;
+  outline-offset: 4px;
+}
+
+.listing-card.selected {
+  border-left-color: #2563eb;
+  box-shadow: 0 6px 14px rgba(37, 99, 235, 0.15);
+}
+
+.listing-content {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.listing-main {
+  flex: 1;
+}
+
+.listing-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+
+.listing-name {
+  font-size: 18px;
+  font-weight: bold;
+  color: #111827;
+  margin: 0;
+}
+
+.featured-badge {
+  background: #dbeafe;
+  color: #1e40af;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.listing-rating {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.rating-stars {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.star-icon {
+  width: 16px;
+  height: 16px;
+  color: #fbbf24;
+}
+
+.rating-value {
+  font-weight: 600;
+  color: #111827;
+}
+
+.rating-reviews {
+  font-size: 14px;
+  color: #6b7280;
+}
+
+.listing-info {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.info-icon {
+  width: 16px;
+  height: 16px;
+  color: #d1d5db;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.info-text {
+  font-size: 14px;
+  color: #6b7280;
+}
+
+.listing-status {
+  font-size: 14px;
+  font-weight: 600;
+  margin: 12px 0 0 0;
+}
+
+.listing-action {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  min-width: 140px;
+}
+
+.status-active {
+  color: #16a34a;
+}
+
+.status-paused {
+  color: #dc2626;
+}
+
+.book-button {
+  background: #2563eb;
+  color: white;
+  font-weight: 600;
+  padding: 8px 24px;
+  border: none;
+  border-radius: 9999px;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background 0.2s;
+  font-size: 14px;
+}
+
+.book-button:hover {
+  background: #1d4ed8;
+}
+
+.book-button:active {
+  background: #1e40af;
+}
+
+.listing-action-message {
+  margin-top: 16px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #dc2626;
+}

@@ -1,0 +1,306 @@
+/* Header User - Đã đăng nhập */
+.header-user {
+  background: linear-gradient(90deg, rgba(12, 77, 162, 1) 0%, rgba(12, 77, 162, 1) 100%);
+  padding: 12px 0;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.header-user-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+/* Logo Section - Giống header thường */
+.header-user .logo-section {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  flex-shrink: 0;
+}
+
+.header-user .logo-image {
+  width: 50px;
+  height: 50px;
+  object-fit: contain;
+}
+
+.header-user .logo-info {
+  display: flex;
+  flex-direction: column;
+  gap: 0px;
+}
+
+.header-user .logo-title {
+  color: rgba(255, 255, 255, 1);
+  font-family: 'Segoe UI', sans-serif;
+  font-size: 16px;
+  font-weight: 900;
+  font-style: normal;
+  line-height: 16px;
+  letter-spacing: 0%;
+  margin: 0;
+}
+
+.header-user .logo-subtitle {
+  color: rgba(255, 255, 255, 0.8);
+  font-family: 'Segoe UI', sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  font-style: italic;
+  line-height: 14px;
+  letter-spacing: 0.5%;
+  margin: 0;
+  margin-top: 5px;
+}
+
+/* Navigation Menu - Giống header thường */
+.header-user .nav-menu {
+  display: flex;
+  gap: 60px;
+  flex: 1;
+  justify-content: center;
+  align-items: center;
+}
+
+.header-user .nav-link {
+  color: rgba(255, 255, 255, 1);
+  text-decoration: none;
+  font-family: 'Segoe UI', sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  font-style: normal;
+  line-height: 16px;
+  letter-spacing: 0%;
+  transition: all 0.3s;
+  white-space: nowrap;
+}
+
+.header-user .nav-link:hover {
+  font-weight: 700;
+}
+
+.header-user .nav-link.active {
+  font-weight: 700;
+}
+
+/* User Section */
+.user-section {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  flex-shrink: 0;
+}
+
+/* Notification */
+.notification-wrapper {
+  position: relative;
+}
+
+.notification-btn {
+  background-color: transparent;
+  border: none;
+  color: white;
+  cursor: pointer;
+  padding: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  transition: opacity 0.3s;
+}
+
+.notification-btn:hover {
+  opacity: 0.8;
+}
+
+.notification-badge {
+  position: absolute;
+  top: 4px;
+  right: 4px;
+  background-color: #ff4444;
+  color: white;
+  font-size: 10px;
+  font-weight: 700;
+  padding: 2px 5px;
+  border-radius: 10px;
+  min-width: 16px;
+  text-align: center;
+}
+
+/* User Info */
+.user-info-wrapper {
+  position: relative;
+}
+
+.user-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+  padding: 8px 12px;
+  border-radius: 25px;
+  transition: background-color 0.3s;
+}
+
+.user-info:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+.user-avatar {
+  width: 40px;
+  height: 40px;
+  background-color: #ffd700;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 16px;
+  color: rgba(12, 77, 162, 1);
+  flex-shrink: 0;
+}
+
+.user-details {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.user-name {
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+  margin: 0;
+  line-height: 1.2;
+}
+
+.user-phone {
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 12px;
+  margin: 0;
+  line-height: 1.2;
+}
+
+.dropdown-icon {
+  color: white;
+  transition: transform 0.3s;
+}
+
+.dropdown-icon.open {
+  transform: rotate(180deg);
+}
+
+/* Dropdown Menu */
+.user-dropdown {
+  position: absolute;
+  top: calc(100% + 10px);
+  right: 0;
+  background-color: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  min-width: 200px;
+  overflow: hidden;
+  z-index: 1000;
+  animation: fadeIn 0.2s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.dropdown-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 20px;
+  color: rgba(1, 1, 1, 1);
+  text-decoration: none;
+  font-family: 'Segoe UI', sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 14px;
+  letter-spacing: 0%;
+  transition: background-color 0.2s;
+  border: none;
+  background: none;
+  width: 100%;
+  text-align: left;
+  cursor: pointer;
+}
+
+.dropdown-item svg {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+  color: rgba(1, 1, 1, 1);
+}
+
+.dropdown-item:hover {
+  background-color: #f5f5f5;
+}
+
+.dropdown-item:hover svg {
+  color: #1a73e8;
+}
+
+.dropdown-item.logout {
+  color: rgba(1, 1, 1, 1);
+  font-weight: 400;
+}
+
+.dropdown-item.logout svg {
+  color: rgba(1, 1, 1, 1);
+}
+
+.dropdown-item.logout:hover {
+  background-color: #fff5f5;
+}
+
+.dropdown-item.logout:hover svg {
+  color: #ff4444;
+}
+
+.dropdown-item.logout:hover {
+  color: #ff4444;
+}
+
+.dropdown-divider {
+  margin: 0;
+  border: none;
+  border-top: 1px solid #e0e0e0;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .header-user-container {
+    gap: 20px;
+  }
+
+  .header-user .nav-menu {
+    gap: 30px;
+  }
+
+  .header-user .nav-link {
+    font-size: 14px;
+  }
+
+  .user-details {
+    display: none;
+  }
+
+  .user-section {
+    gap: 12px;
+  }
+}

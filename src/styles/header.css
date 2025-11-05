@@ -1,0 +1,136 @@
+.header {
+  background: linear-gradient(90deg, rgba(12, 77, 162, 1) 0%, rgba(12, 77, 162, 1) 100%);
+  padding: 12px 0;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.header-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+.logo-section {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  flex-shrink: 0;
+}
+
+.logo-image {
+  width: 50px;
+  height: 50px;
+  object-fit: contain;
+}
+
+.logo-badge {
+  width: 50px;
+  height: 50px;
+  background-color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  color: #0052cc;
+  font-size: 20px;
+}
+
+.logo-info {
+  display: flex;
+  flex-direction: column;
+  gap: 0px;
+}
+
+.logo-title {
+  color: rgba(255, 255, 255, 1);
+  font-family: 'Segoe UI', sans-serif;
+  font-size: 16px;
+  font-weight: 900;
+  font-style: normal;
+  line-height: 16px;
+  letter-spacing: 0%;
+  margin: 0;
+}
+
+.logo-subtitle {
+  color: rgba(255, 255, 255, 0.8);
+  font-family: 'Segoe UI', sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  font-style: italic;
+  line-height: 14px;
+  letter-spacing: 0.5%;
+  margin: 0;
+  margin-top: 5px;
+}
+
+.nav-menu {
+  display: flex;
+  gap: 60px;
+  flex: 1;
+  justify-content: center;
+  align-items: center;
+}
+
+.nav-link {
+  color: rgba(255, 255, 255, 1);
+  text-decoration: none;
+  font-family: 'Segoe UI', sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  font-style: normal;
+  line-height: 16px;
+  letter-spacing: 0%;
+  transition: all 0.3s;
+  white-space: nowrap;
+}
+
+.nav-link:hover {
+  font-weight: 700;
+}
+
+.nav-link.active {
+  font-weight: 700;
+}
+
+.login-btn {
+  background-color: transparent;
+  border: 2px solid rgba(255, 255, 255, 1);
+  border-radius: 100px;
+  color: rgba(255, 255, 255, 1);
+  padding: 14px 30px;
+  font-family: 'Averta', 'Segoe UI', sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  font-style: normal;
+  line-height: 16px;
+  letter-spacing: 0%;
+  cursor: pointer;
+  transition: all 0.3s;
+  white-space: nowrap;
+  margin-left: 0;
+}
+
+.login-btn:hover {
+  background-color: white;
+  color: rgba(12, 77, 162, 1);
+}
+
+@media (max-width: 768px) {
+  .header-container {
+    gap: 20px;
+  }
+
+  .nav-menu {
+    gap: 15px;
+  }
+
+  .nav-link {
+    font-size: 12px;
+  }
+}

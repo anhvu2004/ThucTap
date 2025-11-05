@@ -1,0 +1,517 @@
+.appointment-details-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #e0f2fe 0%, #e0e7ff 100%);
+  padding: 32px 16px;
+}
+
+.appointment-details-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  background: white;
+  border-radius: 16px;
+  padding: 32px 40px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* Breadcrumb */
+.breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 24px;
+  font-size: 14px;
+}
+
+.breadcrumb-back {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  background: none;
+  border: none;
+  color: #2563eb;
+  cursor: pointer;
+  font-size: 14px;
+  padding: 0;
+  transition: opacity 0.2s;
+}
+
+.breadcrumb-back:hover {
+  opacity: 0.8;
+}
+
+.breadcrumb-current {
+  color: #0f172a;
+  font-weight: 600;
+}
+
+/* Layout */
+.details-wrapper {
+  display: grid;
+  grid-template-columns: 240px 1fr;
+  gap: 40px;
+  align-items: flex-start;
+}
+
+/* Left Sidebar */
+.appointment-sidebar-left {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  position: sticky;
+  top: 32px;
+}
+
+.sidebar-illustration {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.sidebar-illustration img {
+  width: 100%;
+  max-width: 200px;
+  height: auto;
+  object-fit: contain;
+}
+
+.sidebar-content {
+  text-align: left;
+}
+
+.sidebar-heading {
+  font-size: 16px;
+  font-weight: 700;
+  color: #0f172a;
+  margin: 0 0 12px 0;
+}
+
+.sidebar-text {
+  font-size: 14px;
+  color: #64748b;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* Main Content */
+.appointment-main-content {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  background: white;
+}
+
+.appointment-main-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 24px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.appointment-time-header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.header-icon {
+  color: #64748b;
+  flex-shrink: 0;
+}
+
+.time-info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.time-slot-header {
+  font-size: 18px;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.time-date-header {
+  font-size: 14px;
+  color: #64748b;
+}
+
+.btn-cancel-header {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: white;
+  color: #ef4444;
+  border: 2px solid #ef4444;
+  border-radius: 8px;
+  padding: 8px 16px;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.btn-cancel-header:hover {
+  background: #fef2f2;
+}
+
+/* Content Sections */
+.content-sections {
+  display: flex;
+  flex-direction: column;
+  padding: 24px;
+  gap: 24px;
+}
+
+.detail-section {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.detail-section-row {
+  display: flex;
+  gap: 24px;
+}
+
+.detail-section-half {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.section-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #64748b;
+  margin: 0;
+}
+
+.section-value {
+  font-size: 15px;
+  font-weight: 500;
+  color: #0f172a;
+  line-height: 1.5;
+}
+
+.section-subvalue {
+  font-size: 13px;
+  color: #64748b;
+  line-height: 1.5;
+}
+
+/* Status Badge */
+.status-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  width: fit-content;
+}
+
+.status-badge.waiting {
+  background: #fef3c7;
+  color: #d97706;
+}
+
+.status-badge.confirmed {
+  background: #d1fae5;
+  color: #059669;
+}
+
+.status-badge.cancelled {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+/* Vehicle Section */
+.vehicle-section {
+  padding-bottom: 24px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.vehicle-info-box {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 16px;
+  background: #f8fafc;
+  border-radius: 8px;
+  border: 1px solid #e2e8f0;
+}
+
+.vehicle-plate-detail {
+  display: inline-block;
+  font-size: 18px;
+  font-weight: 700;
+  padding: 8px 16px;
+  border-radius: 6px;
+  border: 2px solid;
+  letter-spacing: 0.5px;
+  flex-shrink: 0;
+}
+
+.vehicle-plate-detail.yellow {
+  background: #fbbf24;
+  color: #000;
+  border-color: #000;
+}
+
+.vehicle-plate-detail.green {
+  background: #10b981;
+  color: white;
+  border-color: #059669;
+}
+
+.vehicle-plate-detail.blue {
+  background: #3b82f6;
+  color: white;
+  border-color: #2563eb;
+}
+
+.vehicle-type-detail {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.vehicle-category {
+  font-size: 13px;
+  color: #64748b;
+}
+
+.vehicle-model {
+  font-size: 15px;
+  font-weight: 600;
+  color: #0f172a;
+}
+
+/* Instructions Box */
+.instructions-box {
+  background: #eff6ff;
+  border: 1px solid #93c5fd;
+  border-radius: 8px;
+  padding: 16px 24px;
+  margin: 0 24px 24px 24px;
+}
+
+.instructions-text {
+  font-size: 14px;
+  color: #1e40af;
+  margin: 0;
+  line-height: 1.5;
+}
+
+/* Modal */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.75);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.modal-content.cancel-modal {
+  background: white;
+  border-radius: 16px;
+  padding: 0;
+  max-width: 480px;
+  width: 90%;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+  overflow: hidden;
+  position: relative;
+}
+
+.modal-icon-warning {
+  background: #fbbf24;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 80px;
+  position: relative;
+}
+
+.warning-icon {
+  width: 56px;
+  height: 56px;
+  background: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 32px;
+  font-weight: 700;
+  color: #fbbf24;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, 0);
+  z-index: 1;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.modal-title-cancel {
+  font-size: 18px;
+  font-weight: 700;
+  color: #0f172a;
+  margin: 40px 32px 12px;
+  text-align: center;
+}
+
+.modal-subtitle {
+  font-size: 14px;
+  color: #475569;
+  text-align: center;
+  margin: 0 32px 8px;
+  line-height: 1.6;
+}
+
+.modal-subtitle strong {
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.modal-text-cancel {
+  font-size: 13px;
+  color: #64748b;
+  text-align: center;
+  margin: 0 32px 20px;
+}
+
+/* Cancel Reasons */
+.cancel-reasons {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 0 32px;
+  margin-bottom: 24px;
+  max-height: 240px;
+  overflow-y: auto;
+}
+
+.reason-option {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  cursor: pointer;
+  padding: 10px 12px;
+  border-radius: 6px;
+  transition: background 0.2s;
+}
+
+.reason-option:hover {
+  background: #f8fafc;
+}
+
+.reason-option input[type="radio"] {
+  width: 18px;
+  height: 18px;
+  margin-top: 2px;
+  cursor: pointer;
+  accent-color: #2563eb;
+  flex-shrink: 0;
+}
+
+.reason-text {
+  font-size: 13px;
+  color: #475569;
+  line-height: 1.5;
+  user-select: none;
+}
+
+/* Modal Buttons */
+.modal-buttons-cancel {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 0 32px 24px;
+}
+
+.modal-btn {
+  padding: 11px 24px;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+  width: 100%;
+}
+
+.btn-confirm-cancel {
+  background: #2563eb;
+  color: white;
+}
+
+.btn-confirm-cancel:hover {
+  background: #1d4ed8;
+}
+
+.btn-skip {
+  background: transparent;
+  color: #64748b;
+  border: none;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  font-size: 13px;
+}
+
+.btn-skip:hover {
+  color: #475569;
+  background: #f8fafc;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .details-wrapper {
+    grid-template-columns: 1fr;
+  }
+
+  .appointment-sidebar-left {
+    display: none;
+  }
+}
+
+@media (max-width: 768px) {
+  .appointment-details-container {
+    padding: 24px 20px;
+  }
+
+  .appointment-main-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+
+  .btn-cancel-header {
+    width: 100%;
+    justify-content: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .appointment-details-page {
+    padding: 16px 12px;
+  }
+
+  .appointment-details-container {
+    padding: 20px 16px;
+  }
+
+  .vehicle-info-box {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

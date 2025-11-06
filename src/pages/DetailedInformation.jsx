@@ -3,11 +3,6 @@
 import { useParams, useNavigate } from "react-router-dom"
 import { CircleArrowRight } from "lucide-react"
 import "../styles/detailedInformation.css"
-import thoisu1 from "../img/thoisu1.jpg"
-import thoisu2 from "../img/thoisu2.jpg"
-import thoisu3 from "../img/thoisu3.jpg"
-import thoisu4 from "../img/thoisu4.jpg"
-import tracuuthongtin from "../img/tracuuthongtin.png"
 
 const NEWS_DATA = {
   1: {
@@ -16,7 +11,7 @@ const NEWS_DATA = {
     category: "Đường sông - Đường biển",
     date: "16/02/2024",
     author: "Administrator",
-    image: thoisu1,
+    image: "/img/thoisu1.jpg",
     content: `
       <p>Ngày 04/02/2024, Đại diện Cảng vụ ĐTND số 2 tham gia Hội nghị truyền truyền Luật giao thông đường thủy nội địa và phát trờ rôi tuyên truyền "Chấp hành nghiêm luật giao thông đường thủy nội địa, mắc áo phao hoặc cám dụng cứ nôi, cứu sinh khi di triến phương tiên thủy nội địa".</p>
       
@@ -33,7 +28,7 @@ const NEWS_DATA = {
     category: "Đường bộ - Đường sắt",
     date: "20/06/2024",
     author: "Administrator",
-    image: thoisu2,
+    image: "/img/thoisu2.jpg",
     content: `
       <p>Văn bản hướng dẫn mới giúp rút ngắn thời gian xử lý hồ sơ và tạo thuận lợi cho chủ phương tiện khi đăng kiểm phương tiện thủy nội địa.</p>
       
@@ -48,7 +43,7 @@ const NEWS_DATA = {
     category: "Tin quốc tế",
     date: "19/06/2024",
     author: "Administrator",
-    image: thoisu3,
+    image: "/img/thoisu3.jpg",
     content: `
       <p>Chính sách mới tăng cường phối hợp giữa các đơn vị đăng kiểm và địa phương nhằm đáp ứng nhu cầu kiểm định cao điểm.</p>
       
@@ -63,7 +58,7 @@ const NEWS_DATA = {
     category: "Tin tức chung",
     date: "22/06/2024",
     author: "Administrator",
-    image: thoisu4,
+    image: "/img/thoisu4.jpg",
     content: `
       <p>Báo cáo nhấn mạnh việc tiếp tục mở rộng các trung tâm đăng kiểm và nâng cấp hạ tầng số phục vụ người dân.</p>
       
@@ -78,7 +73,7 @@ const NEWS_DATA = {
     category: "Tin tức chung",
     date: "22/06/2024",
     author: "Administrator",
-  image: tracuuthongtin,
+    image: "/img/tracuuthongtin.png",
     content: `
       <p>Phiên bản mới bổ sung thông báo theo dõi hồ sơ, hỗ trợ đặt lịch liên tỉnh và tích hợp tra cứu giấy tờ xe.</p>
       
@@ -92,25 +87,25 @@ const RELATED_NEWS = [
     id: 1,
     title: "Tiếp tục chấn chỉnh hoạt động đăng kiểm xe cơ giới, sớm giải...",
     date: "14 Tháng 6, 2024",
-    image: thoisu1
+    image: "/img/thoisu1.jpg"
   },
   {
     id: 2,
     title: "Quy định mới về đăng kiểm viên và nhân viên nghiệp vụ đăng kiểm",
     date: "12 Tháng 6, 2024",
-    image: thoisu2
+    image: "/img/thoisu2.jpg"
   },
   {
     id: 3,
     title: "Khai mạc triển lãm về hàng hải, đóng tàu Việt Nam",
     date: "11 Tháng 6, 2024",
-    image: thoisu3
+    image: "/img/thoisu3.jpg"
   },
   {
     id: 4,
     title: "Dự dự phát triển logistics và chiếc 'chia khóa' trong tay doanh nghiệp",
     date: "10 Tháng 6, 2024",
-    image: thoisu4
+    image: "/img/thoisu4.jpg"
   }
 ]
 

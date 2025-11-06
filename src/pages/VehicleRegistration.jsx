@@ -2,7 +2,6 @@ import { useState } from "react"
 import { useNavigate } from "react-router-dom"
 import { ChevronLeft } from "lucide-react"
 import NotificationModal from "../components/NotificationModal"
-import vehicleImage from "../img/ô.png"
 import "../styles/vehicleRegistration.css"
 
 export default function VehicleRegistration() {
@@ -110,7 +109,7 @@ export default function VehicleRegistration() {
           {/* Left side - Image and Info */}
           <div className="registration-sidebar">
             <div className="sidebar-image">
-              <img src={vehicleImage} alt="Đăng ký phương tiện" />
+              <img src="/img/ô.png" alt="Đăng ký phương tiện" />
             </div>
             <div className="sidebar-info">
               <h3 className="sidebar-title">Bắt đầu</h3>

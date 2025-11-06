@@ -1,7 +1,6 @@
 import { useState } from "react"
 import { useNavigate } from "react-router-dom"
 import { Calendar, ChevronRight } from "lucide-react"
-import inspectionImage from "../img/dangkiphuongtien.png"
 import "../styles/vehicleInspection.css"
 
 // Mock data - change to [] to test empty state
@@ -83,7 +82,7 @@ function EmptyState({ onScheduleClick }) {
   return (
     <div className="empty-inspection-state">
       <div className="empty-inspection-illustration">
-        <img src={inspectionImage} alt="Đặt lịch đăng kiểm" />
+        <img src="/img/dangkiphuongtien.png" alt="Đặt lịch đăng kiểm" />
       </div>
       <h2 className="empty-inspection-title">Chưa có lịch hẹn đăng kiểm nào!</h2>
       <p className="empty-inspection-description">
@@ -101,7 +100,7 @@ function InspectionSidebar() {
   return (
     <div className="inspection-sidebar">
       <div className="sidebar-illustration">
-        <img src={inspectionImage} alt="Đặt lịch đăng kiểm" />
+        <img src="/img/dangkiphuongtien.png" alt="Đặt lịch đăng kiểm" />
       </div>
       <div className="sidebar-content">
         <h3 className="sidebar-heading">Bắt đầu</h3>

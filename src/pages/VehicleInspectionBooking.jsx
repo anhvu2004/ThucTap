@@ -2,7 +2,6 @@ import { useState } from "react"
 import { useNavigate } from "react-router-dom"
 import { OctagonAlert } from "lucide-react"
 import DateTimeModal from "../components/DateTimeModal"
-import bookingIllustration from "../img/dangkiphuongtien.png"
 import "../styles/vehicleInspectionBooking.css"
 
 export default function VehicleInspectionBooking() {
@@ -60,7 +59,7 @@ export default function VehicleInspectionBooking() {
           {/* Left Sidebar */}
           <div className="booking-sidebar-left">
             <div className="sidebar-illustration">
-              <img src={bookingIllustration} alt="Booking" />
+              <img src="/img/dangkiphuongtien.png" alt="Booking" />
             </div>
             <div className="sidebar-content">
               <h3 className="sidebar-heading">Bắt đầu</h3>

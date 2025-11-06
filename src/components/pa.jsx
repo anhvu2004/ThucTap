@@ -2,22 +2,6 @@
 
 import { Fragment, useState } from "react"
 import { Link } from "react-router-dom"
-import ic1 from "../img/ic1.png"
-import ic2 from "../img/ic2.png"
-import ic3 from "../img/ic3.png"
-import dexuatkiennghi from "../img/dexuatkiennghi.png"
-import tracuuthongtin from "../img/tracuuthongtin.png"
-import dt from "../img/dt.png"
-import thoisu1 from "../img/thoisu1.jpg"
-import thoisu2 from "../img/thoisu2.jpg"
-import thoisu3 from "../img/thoisu3.jpg"
-import maQR from "../img/maQZ.png"
-import appstore from "../img/appstore.png"
-import ggplay from "../img/ggplay.png"
-import logo from "../img/logo.png"
-import logoCA from "../img/logoCA.png"
-import logoHangHai from "../img/logoHangHai.png"
-import logoHangKhong from "../img/logoHangKhong.png"
 import "../styles/pa.css"
 
 const steps = [
@@ -25,21 +9,21 @@ const steps = [
     id: "register",
     title: "Đăng ký phương tiện",
     description: "Nhập thông tin chính xác theo thông tin ghi trên đăng ký/ cá vệ xe",
-    icon: ic1,
+    icon: "/img/ic1.png",
     color: "blue",
   },
   {
     id: "select",
     title: "Chọn Trung tâm và thời gian",
     description: "Lựa chọn Trung tâm đăng kiểm, ngày và khoảng giờ phù hợp",
-    icon: ic2,
+    icon: "/img/ic2.png",
     color: "blue",
   },
   {
     id: "confirm",
     title: "Xác nhận lịch hẹn",
     description: "Xác nhận thông tin và nhận thông báo lịch hẹn từ hệ thống",
-    icon: ic3,
+    icon: "/img/ic3.png",
     color: "green",
   },
 ]
@@ -88,7 +72,7 @@ export default function RegistrationProcess() {
           {/* Left Card */}
           <div className="info-card">
             <div className="card-illustration">
-              <img src={dexuatkiennghi} alt="Đề xuất kiến nghị" />
+              <img src="/img/dexuatkiennghi.png" alt="Đề xuất kiến nghị" />
             </div>
             <div className="card-copy">
               <h4 className="card-title">Gửi đề xuất kiến nghị</h4>
@@ -100,7 +84,7 @@ export default function RegistrationProcess() {
           {/* Right Card */}
           <div className="info-card">
             <div className="card-illustration">
-              <img src={tracuuthongtin} alt="Tra cứu thông tin" />
+              <img src="/img/tracuuthongtin.png" alt="Tra cứu thông tin" />
             </div>
             <div className="card-copy">
               <h4 className="card-title">Tra cứu thông tin vi phạm</h4>
@@ -215,24 +199,24 @@ function AppPromotionSection() {
             <div className="app-download-section">
               <div className="qr-code-container">
                 <div className="qr-code-box">
-                  <img src={maQR} alt="QR Code" style={{width: '100%', height: '100%', objectFit: 'contain'}} />
+                  <img src="/img/maQZ.png" alt="QR Code" style={{width: '100%', height: '100%', objectFit: 'contain'}} />
                 </div>
               </div>
 
               <div className="download-buttons">
                 <p className="download-label">Quét mã hoặc tải ứng dụng tại đây</p>
                 <button className="btn-download btn-google-play">
-                  <img src={ggplay} alt="Google Play" style={{width: '120px', height: 'auto'}} />
+                  <img src="/img/ggplay.png" alt="Google Play" style={{width: '120px', height: 'auto'}} />
                 </button>
                 <button className="btn-download btn-app-store">
-                  <img src={appstore} alt="App Store" style={{width: '120px', height: 'auto'}} />
+                  <img src="/img/appstore.png" alt="App Store" style={{width: '120px', height: 'auto'}} />
                 </button>
               </div>
             </div>
           </div>
 
           <div className="phone-mockups">
-            <img src={dt} alt="Phone mockup" style={{width: '100%', height: 'auto'}} />
+            <img src="/img/dt.png" alt="Phone mockup" style={{width: '100%', height: 'auto'}} />
           </div>
         </div>
       </div>
@@ -246,21 +230,21 @@ function NewsSection() {
       id: 1,
       date: "22 Tháng 6, 2024",
       title: "Đăng bộ Cục ĐKVN: Sơ kết công tác 6 tháng đầu năm, triển khai nhiệm vụ...",
-  image: thoisu1,
+      image: "/img/thoisu1.jpg",
       href: "/news",
     },
     {
       id: 2,
       date: "20 Tháng 6, 2024",
       title: "Thông tư số 16 gỡ vướng đăng kiểm phương tiện thủy nội địa",
-  image: thoisu2,
+      image: "/img/thoisu2.jpg",
       href: "/news",
     },
     {
       id: 3,
       date: "19 Tháng 6, 2024",
       title: "Nghị định 30: Huy động tối đa nguồn lực đáp ứng nhu cầu kiểm định xe cơ giới",
-  image: thoisu3,
+      image: "/img/thoisu3.jpg",
       href: "/news",
     }
   ]
@@ -293,23 +277,23 @@ function NewsSection() {
           <h3 className="links-title">LIÊN KẾT WEBSITE</h3>
           <div className="links-grid">
             <a href="#" className="link-badge">
-              <img src={logo} alt="Cục Đăng Kiểm Việt Nam" className="link-logo" />
+              <img src="/img/logo.png" alt="Cục Đăng Kiểm Việt Nam" className="link-logo" />
               <span className="link-text">CỔNG THÔNG TIN<br/>CỤC ĐĂNG KIỂM VIỆT NAM</span>
             </a>
             <a href="#" className="link-badge">
-              <img src={logoCA} alt="Bộ Giao Thông Vận Tải" className="link-logo" />
+              <img src="/img/logoCA.png" alt="Bộ Giao Thông Vận Tải" className="link-logo" />
               <span className="link-text">CỔNG THÔNG TIN<br/>BỘ GIAO THÔNG VẬN TẢI</span>
             </a>
             <a href="#" className="link-badge">
-              <img src={logoHangHai} alt="Cục Hàng Hải" className="link-logo" />
+              <img src="/img/logoHangHai.png" alt="Cục Hàng Hải" className="link-logo" />
               <span className="link-text">CỤC HÀNG HẢI</span>
             </a>
             <a href="#" className="link-badge aviation">
-              <img src={logoHangKhong} alt="Cục Hàng Không" className="link-logo" />
+              <img src="/img/logoHangKhong.png" alt="Cục Hàng Không" className="link-logo" />
               <span className="link-text">CỤC HÀNG KHÔNG</span>
             </a>
             <a href="#" className="link-badge public-service">
-              <img src={logoCA} alt="Cổng Dịch Vụ Công Quốc Gia" className="link-logo" />
+              <img src="/img/logoCA.png" alt="Cổng Dịch Vụ Công Quốc Gia" className="link-logo" />
               <span className="link-text">CỔNG DỊCH VỤ CÔNG<br/>QUỐC GIA</span>
             </a>
           </div>
@@ -328,7 +312,7 @@ function FooterSection() {
           <div className="footer-column">
             <div className="footer-logo-section">
               <div className="footer-logo-badge">
-                <img src={logo} alt="Logo" style={{width: '100%', height: '100%', objectFit: 'contain'}} />
+                <img src="/img/logo.png" alt="Logo" style={{width: '100%', height: '100%', objectFit: 'contain'}} />
               </div>
               <div>
                 <h3 className="footer-org-name">Cục Đăng kiểm Việt Nam</h3>

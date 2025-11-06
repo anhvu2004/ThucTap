@@ -1,7 +1,6 @@
 import { useState } from "react"
 import { useNavigate, useParams } from "react-router-dom"
 import { ChevronLeft, Calendar, MapPin, Clock, Car, Trash2 } from "lucide-react"
-import vehicleImage from "../img/ô.png"
 import "../styles/appointmentDetails.css"
 
 // Mock data for appointment details
@@ -98,7 +97,7 @@ export default function AppointmentDetails() {
           {/* Left Sidebar */}
           <div className="appointment-sidebar-left">
             <div className="sidebar-illustration">
-              <img src={vehicleImage} alt="Vehicle" />
+              <img src="/img/ô.png" alt="Vehicle" />
             </div>
             <div className="sidebar-content">
               <h3 className="sidebar-heading">Bắt đầu</h3>

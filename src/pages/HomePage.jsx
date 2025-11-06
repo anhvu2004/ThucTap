@@ -4,8 +4,6 @@ import { useState } from "react"
 import { useNavigate } from "react-router-dom"
 import { ChevronDown, MapPin, CalendarDays, RefreshCcw } from "lucide-react"
 import RegistrationProcess from "../components/pa"
-import lich from "../img/lich.png"
-import o from "../img/ô.png"
 import "../styles/home.css"
 
 export default function Home() {
@@ -23,7 +21,7 @@ export default function Home() {
           <div className="stat-card-inline">
             <div className="stat-header-inline">
               <div className="stat-icon-inline">
-                <img src={lich} alt="Lịch" style={{width: '70px', height: '70px', objectFit: 'contain'}} />
+                <img src="/img/lich.png" alt="Lịch" style={{width: '70px', height: '70px', objectFit: 'contain'}} />
               </div>
               <div className="stat-title-group">
                 <div className="stat-number-inline">0</div>
@@ -48,7 +46,7 @@ export default function Home() {
           <div className="stat-card-inline">
             <div className="stat-header-inline">
               <div className="stat-icon-inline">
-                <img src={o} alt="Ô tô" style={{width: '70px', height: '70px', objectFit: 'contain'}} />
+                <img src="/img/ô.png" alt="Ô tô" style={{width: '70px', height: '70px', objectFit: 'contain'}} />
               </div>
               <div className="stat-title-group">
                 <div className="stat-number-inline">0</div>

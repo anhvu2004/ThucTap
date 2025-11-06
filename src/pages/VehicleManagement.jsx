@@ -3,8 +3,6 @@
 import { useState } from "react"
 import { useNavigate } from "react-router-dom"
 import { Plus, Calendar } from "lucide-react"
-import carImage from "../img/ô.png"
-import emptyStateImage from "../img/dangkiphuongtien.png"
 import "../styles/vehicleManagement.css"
 
 // Mock data - có thể thay đổi để test 2 trạng thái
@@ -93,7 +91,7 @@ function EmptyState({ onRegisterClick }) {
   return (
     <div className="empty-state">
       <div className="empty-illustration">
-        <img src={emptyStateImage} alt="Đăng ký phương tiện" />
+        <img src="/img/dangkiphuongtien.png" alt="Đăng ký phương tiện" />
       </div>
       <h2 className="empty-title">Chưa có phương tiện nào được đăng ký</h2>
       <p className="empty-description">
@@ -111,7 +109,7 @@ function VehicleInfo() {
   return (
     <div className="vehicle-info-section">
       <div className="info-image">
-        <img src={carImage} alt="Vehicle illustration" />
+        <img src="/img/ô.png" alt="Vehicle illustration" />
       </div>
       <div className="info-text">
         <h3 className="info-title">Bắt đầu</h3>

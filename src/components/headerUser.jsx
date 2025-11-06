@@ -2,6 +2,7 @@
 import { useState, useEffect } from 'react'
 import { Bell, ChevronDown, Truck } from 'lucide-react'
 import { NavLink, useNavigate, useLocation } from 'react-router-dom'
+import logo from "../img/logo.png"
 import "../styles/headerUser.css"
 
 export default function HeaderUser({ children, onLogout }) {
@@ -59,7 +60,7 @@ export default function HeaderUser({ children, onLogout }) {
         <div className="header-user-container">
           {/* Logo Section */}
           <div className="logo-section">
-            <img src="/src/img/logo.png" alt="Logo" className="logo-image" />
+            <img src={logo} alt="Logo" className="logo-image" />
             <div className="logo-info">
               <p className="logo-title">CỤC ĐĂNG KIỂM VIỆT NAM</p>
               <p className="logo-subtitle">HỆ THỐNG ĐẶT LỊCH ĐĂNG KIỂM</p>

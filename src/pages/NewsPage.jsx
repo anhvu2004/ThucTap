@@ -1,6 +1,11 @@
 "use client"
 
 import { Link } from "react-router-dom"
+import thoisu1 from "../img/thoisu1.jpg"
+import thoisu2 from "../img/thoisu2.jpg"
+import thoisu3 from "../img/thoisu3.jpg"
+import thoisu4 from "../img/thoisu4.jpg"
+import tracuuthongtin from "../img/tracuuthongtin.png"
 import "../styles/news.css"
 
 const NEWS_ITEMS = [
@@ -10,7 +15,7 @@ const NEWS_ITEMS = [
     description:
       "Đối với chủ phương tiện đã đăng ký sử dụng ứng dụng đặt lịch hẹn đăng kiểm trực tuyến của Cục Đăng kiểm VN, có thể tra cứu phạt nguội ngay trên ứng dụng.",
     date: "22 Tháng 6, 2024",
-    image: "/src/img/thoisu1.jpg",
+  image: thoisu1,
     href: "#",
   },
   {
@@ -19,7 +24,7 @@ const NEWS_ITEMS = [
     description:
       "Văn bản hướng dẫn mới giúp rút ngắn thời gian xử lý hồ sơ và tạo thuận lợi cho chủ phương tiện khi đặt lịch kiểm định định kỳ.",
     date: "22 Tháng 6, 2024",
-    image: "/src/img/thoisu2.jpg",
+  image: thoisu2,
     href: "#",
   },
   {
@@ -28,7 +33,7 @@ const NEWS_ITEMS = [
     description:
       "Chính sách mới tăng cường phối hợp giữa các đơn vị đăng kiểm và địa phương nhằm đáp ứng nhu cầu kiểm định cao điểm.",
     date: "22 Tháng 6, 2024",
-    image: "/src/img/thoisu3.jpg",
+  image: thoisu3,
     href: "#",
   },
   {
@@ -37,7 +42,7 @@ const NEWS_ITEMS = [
     description:
       "Báo cáo nhấn mạnh việc tiếp tục mở rộng các trung tâm đăng kiểm và nâng cấp hạ tầng số phục vụ người dân.",
     date: "22 Tháng 6, 2024",
-    image: "/src/img/thoisu4.jpg",
+  image: thoisu4,
     href: "#",
   },
   {
@@ -46,7 +51,7 @@ const NEWS_ITEMS = [
     description:
       "Phiên bản mới bổ sung thông báo theo dõi hồ sơ, hỗ trợ đặt lịch liên tỉnh và tích hợp tra cứu giấy tờ xe.",
     date: "22 Tháng 6, 2024",
-    image: "/src/img/tracuuthongtin.png",
+  image: tracuuthongtin,
     href: "#",
   },
 ]

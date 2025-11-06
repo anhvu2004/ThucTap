@@ -1,5 +1,6 @@
 "use client"
 import { NavLink, useNavigate, useLocation } from 'react-router-dom'
+import logo from "../img/logo.png"
 import "../styles/header.css"
 
 export default function Header({ children, onOpenLogin }) {
@@ -39,7 +40,7 @@ export default function Header({ children, onOpenLogin }) {
       <header className="header">
         <div className="header-container">
           <div className="logo-section">
-            <img src="/src/img/logo.png" alt="Logo" className="logo-image" />
+            <img src={logo} alt="Logo" className="logo-image" />
             <div className="logo-info">
               <p className="logo-title">CỤC ĐĂNG KIỂM VIỆT NAM</p>
               <p className="logo-subtitle">HỆ THỐNG BẢO HÀNH ĐĂNG KIỂM</p>

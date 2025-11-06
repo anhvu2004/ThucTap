@@ -7,6 +7,7 @@ import thoisu1 from "../img/thoisu1.jpg"
 import thoisu2 from "../img/thoisu2.jpg"
 import thoisu3 from "../img/thoisu3.jpg"
 import thoisu4 from "../img/thoisu4.jpg"
+import tracuuthongtin from "../img/tracuuthongtin.png"
 
 const NEWS_DATA = {
   1: {
@@ -77,7 +78,7 @@ const NEWS_DATA = {
     category: "Tin tức chung",
     date: "22/06/2024",
     author: "Administrator",
-    image: "/src/img/tracuuthongtin.png",
+  image: tracuuthongtin,
     content: `
       <p>Phiên bản mới bổ sung thông báo theo dõi hồ sơ, hỗ trợ đặt lịch liên tỉnh và tích hợp tra cứu giấy tờ xe.</p>
       
